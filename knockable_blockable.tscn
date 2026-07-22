@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://dwaglfofaarcw"]
+
+[ext_resource type="Texture2D" uid="uid://2gl814cfo0v3" path="res://icon.svg" id="1_becop"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s27hi"]
+size = Vector2(126, 124)
+
+[node name="KnockableBlockable" type="RigidBody2D"]
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_s27hi")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_becop")

@@ -1,0 +1,41 @@
+[gd_scene load_steps=6 format=3 uid="uid://sc0v02n625ph"]
+
+[ext_resource type="Script" uid="uid://da2clufm5xdcv" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="Texture2D" uid="uid://2gl814cfo0v3" path="res://icon.svg" id="2_i3pqv"]
+[ext_resource type="Texture2D" uid="uid://bcbr7jlvnkir6" path="res://arruh.png" id="3_i3pqv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i3pqv"]
+size = Vector2(60, 58.201893)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8uh7m"]
+radius = 68.51
+
+[node name="player" type="CharacterBody2D"]
+collision_layer = 2
+script = ExtResource("1_onrkg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+scale = Vector2(1.585, 1.585)
+shape = SubResource("RectangleShape2D_i3pqv")
+disabled = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_i3pqv")
+
+[node name="RigidBody2D3" type="RigidBody2D" parent="."]
+collision_layer = 2
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="RigidBody2D3"]
+shape = SubResource("CircleShape2D_8uh7m")
+
+[node name="aroo" type="Sprite2D" parent="."]
+visible = false
+texture = ExtResource("3_i3pqv")
+offset = Vector2(68.94, -71.335)
+
+[node name="LegsArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="LegsArea"]
+position = Vector2(0, 33.125)
+scale = Vector2(1.585, 1.585)
+shape = SubResource("RectangleShape2D_i3pqv")
