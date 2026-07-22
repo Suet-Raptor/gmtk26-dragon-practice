@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://b8vol6rol4eti"]
+
+[ext_resource type="PackedScene" uid="uid://sc0v02n625ph" path="res://player.tscn" id="1_6uqi0"]
+[ext_resource type="PackedScene" uid="uid://b8antli8u0fwo" path="res://wall.tscn" id="2_ppyta"]
+[ext_resource type="PackedScene" uid="uid://dwaglfofaarcw" path="res://knockable_blockable.tscn" id="3_ykrsh"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="player" parent="." instance=ExtResource("1_6uqi0")]
+position = Vector2(371, 159)
+
+[node name="StaticBody2D" parent="." instance=ExtResource("2_ppyta")]
+position = Vector2(736, 662)
+scale = Vector2(14.72, 1)
+
+[node name="KnockableBlockable" parent="." instance=ExtResource("3_ykrsh")]
+position = Vector2(799, 316)
+
+[node name="KnockableBlockable2" parent="." instance=ExtResource("3_ykrsh")]
+position = Vector2(783, 149)
+
+[node name="KnockableBlockable3" parent="." instance=ExtResource("3_ykrsh")]
+position = Vector2(785, -43)
